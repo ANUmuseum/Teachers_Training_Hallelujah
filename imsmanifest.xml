@@ -1,0 +1,198 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<manifest identifier="_5Unj4jiVobp" version="1.0" xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2" xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsproject.org/xsd/imscp_rootv1p1p2 imscp_rootv1p1p2.xsd http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd http://www.adlnet.org/xsd/adlcp_rootv1p2 adlcp_rootv1p2.xsd">
+  <metadata>
+    <schema>ADL SCORM</schema>
+    <schemaversion>1.2</schemaversion>
+    <lom xmlns="http://www.imsglobal.org/xsd/imsmd_rootv1p2p1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd">
+      <general>
+        <title>
+          <langstring xml:lang="x-none">לומדת הכשרה למורים - גלריית הללויה</langstring>
+        </title>
+      </general>
+      <lifecycle>
+        <version>
+          <langstring xml:lang="x-none">1</langstring>
+        </version>
+        <status>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">Final</langstring>
+          </value>
+        </status>
+      </lifecycle>
+      <metametadata>
+        <metadatascheme>ADL SCORM 1.2</metadatascheme>
+      </metametadata>
+      <educational>
+        <typicallearningtime>
+          <datetime>PT0H0M0S</datetime>
+        </typicallearningtime>
+      </educational>
+      <rights>
+        <cost>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">yes</langstring>
+          </value>
+        </cost>
+        <copyrightandotherrestrictions>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">yes</langstring>
+          </value>
+        </copyrightandotherrestrictions>
+      </rights>
+    </lom>
+  </metadata>
+  <organizations default="לומדת_הכשרה_למורים_-_גלריית_הללויה_ORG">
+    <organization identifier="לומדת_הכשרה_למורים_-_גלריית_הללויה_ORG">
+      <title>לומדת הכשרה למורים - גלריית הללויה</title>
+      <item identifier="לומדה_SCO" isvisible="true" identifierref="__5Unj4jiVobp_RES">
+        <title>לומדת הכשרה למורים - גלריית הללויה</title>
+      </item>
+    </organization>
+  </organizations>
+  <resources>
+    <resource identifier="__5Unj4jiVobp_RES" type="webcontent" href="index_lms.html" adlcp:scormtype="sco">
+      <file href="story_content/thumbnail.jpg" />
+      <file href="mobile/6lQbJzBaeQX.png" />
+      <file href="story_content/video_6GBUaCQiP3b_5_48_960x540.mp4" />
+      <file href="mobile/poster_5eEpGXA5qFS_video_6GBUaCQiP3b_5_48_960x540.jpg" />
+      <file href="mobile/6PijbJHPxwf.png" />
+      <file href="mobile/6CJ0R7lHfWU_P_82_169_1870_1323.jpg" />
+      <file href="mobile/5dHOTpk2OzQ.png" />
+      <file href="mobile/6oPSI5lS6fG.jpg" />
+      <file href="mobile/5cXl0xj73Bs.jpg" />
+      <file href="mobile/5UgYHUaoh0T.jpg" />
+      <file href="mobile/5xxz9iDHfpc_P_205_63_287_733.jpg" />
+      <file href="mobile/6WYJeemtSIN_P_235_70_217_726.jpg" />
+      <file href="mobile/5iqblGLQ4jA.jpg" />
+      <file href="mobile/6mcobY7vPoS_P_130_0_556_859.jpg" />
+      <file href="mobile/6IaT9PhdSV0_P_60_0_626_859.jpg" />
+      <file href="mobile/6T1msMFCgNn.jpg" />
+      <file href="mobile/5nNl8I6fTOR.jpg" />
+      <file href="mobile/5nxQc8aRm9C.jpg" />
+      <file href="mobile/5zQMJNoyQun.jpg" />
+      <file href="story_content/6FnmAripMNf.html" />
+      <file href="mobile/6FnmAripMNf6KwNS48lr5Z{Width=691.5557, Height=389}Light.png" />
+      <file href="story_content/5lf1T2r8ub2.html" />
+      <file href="mobile/5lf1T2r8ub25fZQyuHmDlg{Width=691.5555, Height=389}Light.png" />
+      <file href="story_content/5vWcOjghVAQ.html" />
+      <file href="mobile/5vWcOjghVAQ5l7qxW71Lta{Width=691.5555, Height=389}Light.png" />
+      <file href="story_content/5yFBQU1RzSL.html" />
+      <file href="mobile/5yFBQU1RzSL6XW9tj8JRIv{Width=691.5555, Height=389}Light.png" />
+      <file href="story_content/5qxO0plmU7v.html" />
+      <file href="mobile/5qxO0plmU7v5jXzgbDPxxS{Width=691.5555, Height=389}Light.png" />
+      <file href="story_content/6mGPjVFcqN1.html" />
+      <file href="mobile/6mGPjVFcqN1647IEGle8zi{Width=691.5555, Height=389}Light.png" />
+      <file href="story_content/5pab6ZRQEVz.html" />
+      <file href="mobile/5pab6ZRQEVz6GW1Sugj8oP{Width=691.5555, Height=389}Light.png" />
+      <file href="story_content/6YkuSnPp9Fg.html" />
+      <file href="mobile/6YkuSnPp9Fg5pTG2Eho2wj{Width=691.5555, Height=389}Light.png" />
+      <file href="mobile/5aVkvA9kHxy_P_116_152_477_583.jpg" />
+      <file href="mobile/5a1Y4Y64ge4.jpg" />
+      <file href="meta.xml" />
+      <file href="mobile/6NTl9gfb39h.jpg" />
+      <file href="story_content/triggers.js" />
+      <file href="story_content/user.js" />
+      <file href="mobile/Shape5vFDbLdmfMq.png" />
+      <file href="mobile/Shape6AIK2ftpjaQ.png" />
+      <file href="mobile/Shape6jF6FhOkcMT.png" />
+      <file href="mobile/Shape6JA6l70nvuA.png" />
+      <file href="mobile/Shape68v9e8mko5z.png" />
+      <file href="mobile/Shape6njjr2uOKZa.png" />
+      <file href="mobile/Shape6THCKkI4SYm.png" />
+      <file href="mobile/Shape5etnflyPLPa.png" />
+      <file href="mobile/Shape5V2ZeAys4LO.png" />
+      <file href="mobile/Shape6SGpqzn6SST.png" />
+      <file href="mobile/Shape5bgLuWd8DgO.png" />
+      <file href="mobile/Shape6kHATGlvBLa.png" />
+      <file href="mobile/Shape5m6iuRb1Sb3.png" />
+      <file href="mobile/Shape6YJySeSX4TW.png" />
+      <file href="mobile/Shape6qoU68DZvSi.png" />
+      <file href="mobile/Shape65yfkjPJKaD.png" />
+      <file href="mobile/Shape5rfpjc6FLAD.png" />
+      <file href="mobile/Shape5zDJglV4CKW.png" />
+      <file href="mobile/Shape5rClO1nZ6mo.png" />
+      <file href="mobile/Shape5ih8lZGiMUe.png" />
+      <file href="mobile/Shape5q0h421ifhE.png" />
+      <file href="mobile/Shape5jamvekCnP3.png" />
+      <file href="mobile/Shape6ECDTea8hK4.png" />
+      <file href="mobile/Shape6l7YEwq7CHD.png" />
+      <file href="mobile/Shape5Vc0e9mThE4.png" />
+      <file href="mobile/Shape5Y3Gt9gYbDO.png" />
+      <file href="mobile/Shape5dO6i3JsHYC.png" />
+      <file href="mobile/Shape6dfIATXf1m3.png" />
+      <file href="mobile/Shape6DoR4s4Hrjk.png" />
+      <file href="mobile/Shape6by8lurOpK5.png" />
+      <file href="mobile/Shape5eaOSVUwNo9.png" />
+      <file href="mobile/Shape5mcaem52UnE.png" />
+      <file href="mobile/Shape6jh0gf8OLRk.png" />
+      <file href="mobile/Shape6IXFLbldszU.png" />
+      <file href="mobile/Shape6PJWYFnezrL.png" />
+      <file href="mobile/Shape5WSHWMleRAb.png" />
+      <file href="html5/data/css/output.min.css" />
+      <file href="html5/data/js/5b2J2WHfb90.js" />
+      <file href="html5/data/js/5bZg9FLhUkB.js" />
+      <file href="html5/data/js/5c6ahvwHidT.js" />
+      <file href="html5/data/js/5fkvMoTsVTe.js" />
+      <file href="html5/data/js/5l4ZnthZx1C.js" />
+      <file href="html5/data/js/5pE7i8v6889.js" />
+      <file href="html5/data/js/5rNN8xsLAcE.js" />
+      <file href="html5/data/js/5t06oEtdlKw.js" />
+      <file href="html5/data/js/5uloqRKaEsj.js" />
+      <file href="html5/data/js/5vM6G4dhONI.js" />
+      <file href="html5/data/js/5wseq8rbHp4.js" />
+      <file href="html5/data/js/5Y8wsuGqi55.js" />
+      <file href="html5/data/js/5ybkUH0sP1E.js" />
+      <file href="html5/data/js/5ZbkdfqnToM.js" />
+      <file href="html5/data/js/5ZnWChPbA3e.js" />
+      <file href="html5/data/js/61nhZnvJrmD.js" />
+      <file href="html5/data/js/62TPJIgdZfM.js" />
+      <file href="html5/data/js/641VtmKuNdN.js" />
+      <file href="html5/data/js/64angS6CK0M.js" />
+      <file href="html5/data/js/64h9A0XK6qR.js" />
+      <file href="html5/data/js/66DWT7Gyb7K.js" />
+      <file href="html5/data/js/67gmv68xX0R.js" />
+      <file href="html5/data/js/69MUszhcgNn.js" />
+      <file href="html5/data/js/69R9DNnl4hg.js" />
+      <file href="html5/data/js/6CjJVLocIaP.js" />
+      <file href="html5/data/js/6IFCemRusim.js" />
+      <file href="html5/data/js/6ipmzow5WId.js" />
+      <file href="html5/data/js/6Jx3JO0PYLp.js" />
+      <file href="html5/data/js/6p0reKn8CJz.js" />
+      <file href="html5/data/js/6p5GTif9adc.js" />
+      <file href="html5/data/js/6plbgjeTFlM.js" />
+      <file href="html5/data/js/6qKT7AH6YF4.js" />
+      <file href="html5/data/js/6QrKM2peLe1.js" />
+      <file href="html5/data/js/6WNYA3LmTpZ.js" />
+      <file href="html5/data/js/6X1bUzGACR3.js" />
+      <file href="html5/data/js/data.js" />
+      <file href="html5/data/js/frame.js" />
+      <file href="html5/data/js/paths.js" />
+      <file href="html5/lib/scripts/bootstrapper.min.js" />
+      <file href="html5/lib/scripts/frame.desktop.min.js" />
+      <file href="html5/lib/scripts/frame.mobile.min.js" />
+      <file href="html5/lib/scripts/slides.min.js" />
+      <file href="html5/lib/stylesheets/desktop.min.css" />
+      <file href="html5/lib/stylesheets/mobile.min.css" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-bold.woff" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-light.woff" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-regular.woff" />
+      <file href="analytics-frame.html" />
+      <file href="story.html" />
+      <file href="index_lms.html" />
+      <file href="lms/AICCComm.html" />
+      <file href="lms/blank.html" />
+      <file href="lms/browsersniff.js" />
+      <file href="lms/goodbye.html" />
+      <file href="lms/scormdriver.js" />
+    </resource>
+  </resources>
+</manifest>
